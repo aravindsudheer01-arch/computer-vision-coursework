@@ -1,0 +1,9 @@
+{
+  "keypoints_left": 500,
+  "keypoints_right": 500,
+  "matches": 149,
+  "inliers": 36,
+  "median_inlier_error_px": 0.5020488836572897,
+  "ransac_threshold_px": 1.0,
+  "visible_coverage_fraction": 1.0
+}

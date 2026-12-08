@@ -1,8 +1,8 @@
 # Computer vision coursework — portfolio editions
 
-**Aravind Sudheer · Monash University, ECE4076 · revised December 2026**
+**Aravind Sudheer · Monash University, ECE4076 & ECE4179 · revised December 2026**
 
-Two educational projects based on completed university labs. The templates defined the problems and scaffolding; my submissions filled in the implementations and experiments. These portfolio editions clean up the code, correct the explanations and add checks. They are not independent inventions or production systems.
+Three educational projects based on completed university coursework. The templates defined the problems and scaffolding; my submissions filled in the implementations and experiments. These portfolio editions clean up the code, correct the explanations and add checks. They are not independent inventions or production systems.
 
 ![Computed panorama from the image-stitching notebook](figures/stitching_panorama.png)
 
@@ -12,14 +12,17 @@ Butterfly photograph: Willem van Aken / CSIRO, [CC BY 3.0](https://creativecommo
 
 Portfolio case studies: [Image stitching](https://aravindsudheer01-arch.github.io/projects/image-stitching/) · [K-means](https://aravindsudheer01-arch.github.io/projects/kmeans-clustering/).
 
+Autoencoder case study: [Denoising autoencoder](https://aravindsudheer01-arch.github.io/projects/denoising-autoencoder/).
+
 ## Open the projects
 
 | Project | Executed notebook | Read-only preview | Main evidence |
 | --- | --- | --- | --- |
 | Image stitching with homographies | [image_stitching.ipynb](image_stitching.ipynb) | [image_stitching.html](image_stitching.html) | [Panorama](figures/stitching_panorama.png), [seam comparison](figures/stitching_comparison.png) |
 | K-means colour and spatial clustering | [kmeans_clustering.ipynb](kmeans_clustering.ipynb) | [kmeans_clustering.html](kmeans_clustering.html) | [Colour comparison](figures/kmeans_colour_comparison.png), [spatial comparison](figures/kmeans_spatial_comparison.png) |
+| Denoising autoencoder | [denoising_autoencoder.ipynb](denoising-autoencoder/denoising_autoencoder.ipynb) | [HTML preview](denoising-autoencoder/denoising_autoencoder.html) | [PSNR comparison](denoising-autoencoder/results/figures/test_psnr.png), [learning curve](denoising-autoencoder/results/figures/learning_curve.png) |
 
-The HTML files include code in expandable sections and embedded outputs. No server, API key or network access is needed to view them. The `.ipynb` files are self-contained: their algorithm functions are visible in the notebook rather than hidden in a library.
+The HTML files include code in expandable sections and embedded outputs. No server, API key or network access is needed to view them. The core algorithms are visible in the notebooks. The autoencoder also uses its packaged figure-formatting helper.
 
 ## What changed
 
@@ -30,7 +33,11 @@ Read [CONTRIBUTIONS.md](CONTRIBUTIONS.md) for a project-by-project distinction b
 
 The stitching viewport and seam remain manually chosen. K-means uses a subsampled image for a manageable demonstration. These choices are documented where they are used.
 
-## Run locally
+## Denoising autoencoder (ECE4179)
+
+The [autoencoder project](denoising-autoencoder/README.md) has its own dependencies, data instructions and nine evaluation tests. Its [contribution breakdown](denoising-autoencoder/CONTRIBUTIONS.md) separates the coursework scaffold, original implementation and later evaluation fixes. The model achieves 26.94 dB mean PSNR on a reserved 270-image split, versus 24.49 dB for a fixed Gaussian baseline. This is a synthetic-noise, image-level experiment, not an external benchmark.
+
+## Run image stitching and K-means locally
 
 Tested with Python 3.12.7, NumPy 1.26.4, OpenCV 4.11.0 and Matplotlib 3.11.2. Use a separate virtual environment so this project does not change other projects' dependencies. The OpenCV distribution is pinned to the tested contrib build, although these examples use only its core features.
 

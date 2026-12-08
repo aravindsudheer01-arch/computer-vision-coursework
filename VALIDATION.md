@@ -29,3 +29,7 @@ The output differs slightly from the old grayscale run because this revision loa
 ## Preservation and publication
 
 SHA-256 checks before and after preparation confirmed that both original submissions and both templates are unchanged. The audit, including their original local paths, is stored outside this portfolio package. No original assessment files were replaced and no credentials are required. Preparation and local validation preceded the separately authorised GitHub and portfolio publication.
+
+## Denoising autoencoder addition
+
+The ECE4179 autoencoder is packaged separately under `denoising-autoencoder/`. Its 11-code-cell notebook is executed, nine evaluation tests pass, and repeated seeded runs match. See [verification](denoising-autoencoder/verification.json) and [results](denoising-autoencoder/results/metrics.json). The original 15 algorithm tests above describe the stitching/K-means projects; the autoencoder checks add nine further tests. Public outputs omit supplied face images and retain only computed numerical charts.

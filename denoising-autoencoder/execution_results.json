@@ -1,0 +1,6 @@
+{
+  "status": "passed",
+  "executed_code_cells": 11,
+  "seconds": 16.12,
+  "method": "Sequential Python execution in a fresh namespace; nbformat validation"
+}

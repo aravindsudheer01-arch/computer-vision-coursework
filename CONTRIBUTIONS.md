@@ -66,3 +66,7 @@ These are revisions of Aravind Sudheer's Monash ECE4076 Lab 2 and Lab 3 submissi
 The December 2026 cleanup, tests and explanatory edits were prepared with AI assistance. This does not transfer the original template's authorship or the established algorithms' invention to the student. OpenCV supplies feature extraction, matching and RANSAC; NumPy implementations cover interpolation, warping/blending and the Lloyd clustering loop.
 
 These are portfolio revisions, not replacement assessment submissions. The original notebooks are retained for an honest comparison.
+
+## Denoising autoencoder — ECE4179
+
+See the [separate contribution breakdown](denoising-autoencoder/CONTRIBUTIONS.md) for the supplied task and architecture, Aravind’s original implementation, and the later evaluation/reproducibility improvements. The original assignment remains unchanged.

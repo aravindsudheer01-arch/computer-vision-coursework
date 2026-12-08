@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.log
+.env
+# Course data and derived face arrays are local, not redistributed.
+data/*.npy
+results/predictions.npz
+# Keep trained weights local pending dataset provenance review before release.
+results/*.pt
+
+results/figures/denoising_comparison.png

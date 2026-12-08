@@ -1,0 +1,14 @@
+{
+  "unit_tests_passed": 9,
+  "cli_and_notebook_metrics_exactly_match": true,
+  "notebook_executed_code_cells": 11,
+  "notebook_format_valid": true,
+  "embedded_png_figures": 2,
+  "original_notebooks_unchanged": true,
+  "original_dataset_unchanged": true,
+  "checkpoint_reload_predictions_match": true,
+  "checkpoint_sha256": "e964c439ea4a90bed5ed57e7f7e8ed4fc35c642ed1b35664401501748d593fed",
+  "scope": "One fixed CPU environment; repeat run checks determinism, not independent statistical replication.",
+  "publication_view_omits_face_examples": true,
+  "public_edition_metrics_match_prepared_experiment": true
+}

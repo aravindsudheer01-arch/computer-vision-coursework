@@ -1,0 +1,59 @@
+{
+  "config": {
+    "seed": 42,
+    "split_seed": 42,
+    "loader_seed": 43,
+    "validation_noise_seed": 44,
+    "test_noise_seed": 45,
+    "sigma": 0.15,
+    "epochs": 30,
+    "batch_size": 64,
+    "latent_dim": 128,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "training_loss_reduction": "sum",
+    "device": "cpu"
+  },
+  "dataset_sha256": "a20fdf7ed7525e5efb8865ffd6d9930bec76faf237b4a8ae143b43ad09a9b8cb",
+  "split_sizes": {
+    "train": 1260,
+    "validation": 270,
+    "test": 270
+  },
+  "selected_epoch": 30,
+  "best_validation_mse": 0.00214940270891896,
+  "metrics": {
+    "noisy": {
+      "mse_per_pixel": 0.02155664935708046,
+      "mean_psnr_db": 16.671884536743164,
+      "std_psnr_db": 0.26072782278060913
+    },
+    "gaussian": {
+      "mse_per_pixel": 0.0035718062426894903,
+      "mean_psnr_db": 24.49161148071289,
+      "std_psnr_db": 0.4224916994571686
+    },
+    "autoencoder": {
+      "mse_per_pixel": 0.0021389732137322426,
+      "mean_psnr_db": 26.9377384185791,
+      "std_psnr_db": 1.4059944152832031
+    }
+  },
+  "ae_psnr_gain_over_noisy_db": 10.265853881835938,
+  "ae_psnr_gain_over_gaussian_db": 2.446126937866211,
+  "checkpoint_reload_verified": true,
+  "python": "3.12.7",
+  "packages": {
+    "torch": "2.2.2",
+    "torchvision": "0.17.2",
+    "numpy": "1.26.4",
+    "Pillow": "10.4.0",
+    "matplotlib": "3.10.0"
+  },
+  "limitations": [
+    "Single training seed and synthetic noise level",
+    "Image-level split; subject identities not supplied or verified",
+    "No claim of superiority to modern denoisers",
+    "Earlier coursework used this dataset; this is a new reserved split, not a new external benchmark"
+  ]
+}
